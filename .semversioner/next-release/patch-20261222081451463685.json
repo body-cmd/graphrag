@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Fix broken notebooks link in graphrag-llm package README."
+}

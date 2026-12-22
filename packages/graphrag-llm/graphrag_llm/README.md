@@ -1,6 +1,6 @@
 # GraphRAG LLM
 
-View the [notebooks](notebooks) for detailed examples.
+View the [notebooks](../notebooks) for detailed examples.
 
 ## Basic Completion
 
